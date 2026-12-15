@@ -1,4 +1,4 @@
-# isonnymichael.github.io
+<img width="1830" height="750" alt="image" src="https://github.com/user-attachments/assets/97360ed7-ee1f-43d2-8c1c-b870cd158f60" /># isonnymichael.github.io
 
 Personal portfolio website for Sonny Michael Wijaya — built with React, Vite, and Tailwind CSS. Deployed automatically to GitHub Pages via GitHub Actions.
 
@@ -92,3 +92,4 @@ The site rebuilds daily at midnight UTC to refresh GitHub stats.
 | `npm run fetch-data` | Fetch GitHub data locally (requires `.env.local`) |
 | `npm run preview` | Preview production build locally |
 | `npm run lint` | Run ESLint |
+Belajar Collaboration dengan Git Source Control
